@@ -3,7 +3,6 @@
 - 💻 Desenvolvedora iOS e Front-end web 
 - 🎓 Graduanda em Ciência da Computação (7/8)
 - 🎒 Alumni do Apple Developer Academy
-- 👩🏻‍💻 Mentora de código
 - 👩🏻‍🦱 Meus pronomes: Ela/Dela
 
 <br>
